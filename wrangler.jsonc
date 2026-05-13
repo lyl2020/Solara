@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "solara9",
+  "name": "solara100",
   "compatibility_date": "2026-05-13",
   "observability": {
     "enabled": true
